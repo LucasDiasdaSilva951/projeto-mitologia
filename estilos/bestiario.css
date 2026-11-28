@@ -39,7 +39,7 @@
 }
 
 main {
-    background-image: linear-gradient(to left, var(--cor1defundo), var(--cor2defundo));
+    background-image: linear-gradient(to bottom, darkred, black);
     padding: 50px;
     display: flex;
     flex-flow: column nowrap;
@@ -86,7 +86,7 @@ section.criaturas > a > div > p {
 
 section.criaturas > a#dracula > div:hover {
     background-color: rgb(63, 10, 10);
-    border: 5px solid darkred;
+    border: 5px solid rgb(30, 0, 139);
     transition: 0.4s;
 }
 
@@ -177,7 +177,7 @@ section.criaturas > a#kelpie > div > img {
 }
 
 section.criaturas > a#puca > div {
-    background-color: rgb(172, 167, 164);
+    background-color: rgb(83, 43, 19);
     border: 5px solid rgb(116, 77, 77);
 }
 
