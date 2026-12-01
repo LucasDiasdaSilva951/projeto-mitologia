@@ -158,7 +158,7 @@ section.paginas {
     background-image: url("../outras-imagens/fundo-medieval-pagprincipal.jpg");
 }
 
-section.paginas > div.seções {
+section.paginas > a > div.seções {
     padding: 25px;
     margin: 15px;
     text-align: center;
@@ -166,77 +166,85 @@ section.paginas > div.seções {
     box-shadow: 2px 2px 0px rgba(0, 0, 0, 0.568);
 }
 
-section.paginas > div#mitologia {
+section.paginas > a > div#mitologia {
     background-image: linear-gradient(to right, rgb(45, 75, 45), rgb(56, 50, 50));
+    width: 90vw;
 }
 
-section.paginas > div#folclore {
+section.paginas > a > div#mitologia:hover {
+    background-image: linear-gradient(to top, rgb(26, 19, 19), darkgreen);
+    transition: 0.4s;
+}
+
+section.paginas > a > div#folclore {
     background-image: linear-gradient(to left, rgb(54, 53, 53), rgb(44, 44, 85));
+    width: 90vw;
 }
 
-section.paginas > div#horror-cosmico {
+section.paginas > a > div#folclore:hover {
+    background-image: linear-gradient(to bottom, rgb(26, 19, 19), rgb(39, 39, 182));
+    transition: 0.4s;
+}
+
+section.paginas > a > div#horror-cosmico {
     background-image: linear-gradient(to left, rgb(14, 13, 13), blue);
+    width: 90vw;
 }
 
-section.paginas > div#criaturas-livros {
+section.paginas > a > div#horror-cosmico:hover {
+    background-image: linear-gradient(to left, rgb(44, 5, 5), rgb(111, 111, 156));
+    width: 90vw;
+}
+
+section.paginas > a > div#criaturas-livros {
     background-image: linear-gradient(to right, darkgray, white);
+    width: 90vw;
 }
 
-section.paginas > div#criaturas-jogos-lendas {
+section.paginas > a > div#criaturas-livros:hover {
+    background-image: linear-gradient(to left, rgb(83, 68, 68), rgb(31, 31, 49));
+    width: 90vw;
+}
+
+section.paginas > a > div#criaturas-jogos-lendas {
     background-image: linear-gradient(to bottom, rgb(37, 73, 37), rgb(230, 230, 171));
+    width: 90vw;
 }
 
-section.paginas > div.seções > a {
+section.paginas > a > div#criaturas-jogos-lendas:hover {
+    background-image: linear-gradient(to bottom, rgb(16, 233, 16), rgb(119, 190, 119));
+    width: 90vw;
+}
+
+section.paginas > a > div.seções > p {
     font: bolder 30px var(--fonte1);
     text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.534);
-    text-decoration: none;
 }
 
-section.paginas > div#mitologia > a {
+section.paginas > a > div#mitologia > p {
     color: rgb(66, 207, 66);
 }
 
-section.paginas > div#folclore > a {
+section.paginas > a > div#folclore > p {
     color: darkgray;
 }
 
-section.paginas > div#horror-cosmico > a {
+section.paginas > a > div#horror-cosmico > p {
     color: rgb(225, 226, 233);
 }
 
-section.paginas > div#criaturas-livros > a {
+section.paginas > a > div#criaturas-livros > p {
     color: rgb(78, 70, 112);
 }
 
-section.paginas > div#criaturas-jogos-lendas > a {
+section.paginas > a > div#criaturas-jogos-lendas > p {
     color: rgb(59, 68, 42);
 }
 
-section.paginas > div#mitologia > a:hover {
-    color: rgb(135, 206, 135);
-    transition: 0.4s;
-} 
-
-section.paginas > div#folclore > a:hover {
-    color: azure;
-    transition: 0.4s;
-}
-
-section.paginas > div#horror-cosmico > a:hover {
-    color: cadetblue;
-    transition: 0.4s;
-}
-
-section.paginas > div#criaturas-livros > a:hover {
-    color: rgb(59, 41, 18);
-    transition: 0.4s;
-}
-
-section.paginas > div#criaturas-jogos-lendas > a:hover {
-    color: darkgreen;
-    transition: 0.4s;
-}
-
-section.paginas > div.seções > img {
+section.paginas > a > div.seções > img {
     height: 150px;
+}
+
+a {
+    text-decoration: none;
 }
