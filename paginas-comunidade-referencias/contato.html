@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../estilos/index.css">
+    <link rel="stylesheet" href="../estilos/contato.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
     <title>Contato</title>
 </head>
@@ -23,18 +24,28 @@
         </nav>
     </header>
     <main>
-        <form action="#" method="post">
-           <label for="inome">Nome: </label>
-           <input type="text" name="nome" id="inome">
-           
-           <label for="iemail">E-mail: </label>
-           <input type="email" name="email" id="iemail">
-
-           <label for="imsg">Mensagem: </label>
-           <textarea name="msg" id="imsg"></textarea>
-
-           <input type="submit" value="Enviar">
-        </form>
+        <section>
+            <h1>CONTATO</h1>
+            <p>Entre em contato conosco.</p>
+            <img src="../outras-imagens/imagem-form.jpg" alt="Imagem de um cavaleiro deitado.">
+            <form action="#" method="post">
+                <h3>Fale Conosco</h3>
+                <p>Tem alguma dúvida, sugestão ou quer nos contar algo? Preencha o formulário abaixo e entraremos em contato o mais breve possível.</p>
+                <p class="descrição">Nome:</p>
+                <label for="inome" id="pessoa"><span class="material-symbols-outlined">person</span></label>
+                <input type="text" name="nome" id="inome" placeholder="Seu nome">
+                <p class="descrição">Email:</p>
+                <label for="iemail" id="email"><span class="material-symbols-outlined" >alternate_email</span></label>
+                <input type="email" name="email" id="iemail" placeholder="Seu e-mail">
+                <p class="descrição">Envie uma mensagem:</p>
+                <label for="imsg" id="chat"><span class="material-symbols-outlined" >chat</span></label>
+                <textarea name="msg" id="imsg" placeholder="Sua mensagem..."></textarea>
+                <label for="enviar" id="enviar"></label>
+                <input type="submit" value="Enviar" id="enviar">
+            </form>
+        </section>
     </main> 
+
+    <script src="../scripts/menu.js"></script>
 </body>
 </html>
