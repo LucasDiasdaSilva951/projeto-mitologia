@@ -34,9 +34,13 @@
     --fonte5: "Lora";
 }
 
+body {
+    background-image: url("../outras-imagens/fundo-tema-papiro.jpg");
+}
+
 main {
-    background-image: linear-gradient(to right, darkred, black);
     padding: 50px;
+    background-color: rgba(0, 0, 0, 0.404);
 }
 
 main > section {
@@ -47,9 +51,10 @@ main > section {
 }
 
 main > section > h1 {
-    color: rgb(177, 126, 50);
-    font-family: var(--fonte2);
+    color: rgb(31, 26, 14);
+    font-family: var(--fonte1);
     padding-bottom: 15px;
+    text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.445);
 }
 
 main > section > article {
@@ -61,12 +66,12 @@ main > section > article {
 main > section > article > p {
     color: white;
     font-family: var(--fonte5);
-    text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.575);
+    text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.726);
     padding: 20px;
 }
 
 main > section > article > img#minotauro {
-    height: 550px;
+    height: 950px;
     width: 100%;
 }
 
