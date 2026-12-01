@@ -50,7 +50,7 @@ main > section {
 }
 
 main > section > img {    
-    height: 400px;
+    height: 800px;
     width: 100%;
     margin: 15px;
 }
@@ -72,7 +72,7 @@ main > section > form > label {
 
 main > section > form > label#pessoa {
     position: absolute;
-    bottom: 590px;
+    bottom: 585px;
     left: 20px;
 }
 
@@ -82,7 +82,7 @@ main > section > form > label#pessoa > span {
 
 main > section > form > label#email {
     position: absolute;
-    bottom: 405px;
+    bottom: 400px;
     left: 20px;
 }
 
@@ -92,7 +92,7 @@ main > section > form > label#email > span {
 
 main > section > form > label#chat {
     position: absolute;
-    bottom: 215px;
+    bottom: 210px;
     left: 20px;
 }
 
