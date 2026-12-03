@@ -42,6 +42,7 @@ main {
     display: flex;
     flex-flow: column nowrap;
     align-items: center;
+    text-align: center;
     padding: 15px;
 }
 
@@ -81,6 +82,7 @@ main > section > section > h1 {
 main > section > section > article {
     margin: 15px;
     padding: 15px;
+    text-align: initial;
 }
 
 main > section > section > article > h3 {

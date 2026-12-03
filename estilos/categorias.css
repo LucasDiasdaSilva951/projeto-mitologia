@@ -69,14 +69,15 @@ main > section > a {
 
 main > section > a > h3 {
     padding: 40px;
-    font: bolder 50px var(--fonte3);
+    font: bolder 40px var(--fonte3);
     color: white;
     text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.493);
+    transition: all 0.4s;
 }
 
 main > section > a > h3:hover {
     background-color: rgba(0, 0, 0, 0.418);
-    transition: 0.4s;
+    transition: all 0.4s;
 }
 
 main > section > h1 {
@@ -94,4 +95,14 @@ main > section > h2 {
 
 a {
     text-decoration: none;
+}
+
+@media (min-width: 668px) {
+    main > section > a > h3 {
+    padding: 40px;
+    font: bolder 50px var(--fonte3);
+    color: white;
+    text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.493);
+    transition: all 0.4s;
+    }
 }
