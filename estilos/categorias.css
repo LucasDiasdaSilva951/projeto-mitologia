@@ -79,6 +79,19 @@ main > section > a > h3:hover {
     transition: 0.4s;
 }
 
+main > section > h1 {
+    font: bolder 40px var(--fonte3);
+    color: white;
+    text-decoration: underline;
+}
+
+main > section > h2 {
+    font: bolder 23px var(--fonte3);
+    color: white;
+    padding: 10px;
+    text-decoration: underline;
+}
+
 a {
     text-decoration: none;
 }
