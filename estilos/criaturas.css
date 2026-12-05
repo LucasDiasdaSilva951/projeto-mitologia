@@ -33,3 +33,54 @@
     --fonte4: "IM Fell";
     --fonte5: "Lora";
 }
+
+body {
+  background-image: url("../imagem-fundo-pagina-criaturas/castelo-fogo-img-celular.png");  
+}
+
+main {
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+    padding: 25px;
+    background-color: rgba(0, 0, 0, 0.527);
+    text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.267);
+}
+
+main > img {
+    width: 95%;
+}
+
+main > h1 {
+    font: 45px var(--fonte2);
+    padding-top: 15px;
+    text-shadow: 2px 2px 0px black;
+}
+
+main > p {
+    font: 20px var(--fonte5);
+    padding-bottom: 15px;
+}
+
+main > section {
+    background-color: rgb(134, 104, 61);
+    width: 100%;
+    padding: 40px;
+    margin: 15px;
+    box-shadow: 2px 2px 0px rgba(0, 0, 0, 0.479);
+    border: 2px solid brown;
+}
+
+main > section > p, strong {
+    font-family: var(--fonte5);
+}
+
+main > section > h3 {
+    font-family: var(--fonte4);
+    font-weight: bold;
+}
+
+main > section > p, h3, ul > li {
+    padding: 5px;
+    font-size: 30px;
+}
